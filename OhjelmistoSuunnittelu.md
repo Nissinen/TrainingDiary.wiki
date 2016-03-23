@@ -14,15 +14,15 @@ Löytyy wikin juuresta tai:
 ### Prototyypin mallinnus
 
 #### Login näkymä
-![]()
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/login.png)
 
 #### Käyttäjän näkymä
-![]()
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/view.png)
 
 ### User case & User story
 
 #### User case
-![]()
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/usercase.png)
 
 #### User story
 - Painonnostajana haluan treeniohjelman joka kulkee aina mukanani.
