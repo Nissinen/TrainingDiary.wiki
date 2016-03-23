@@ -32,3 +32,5 @@ Löytyy wikin juuresta tai:
 - Käyttäjänä haluasin tallentaa paperilliset treeniohjelmani nettiin, jotta voin tarkistaa treeniohjelmani treenin aikana.
 - Käyttäjänä tahtoisin nähdä treenitulosteni ajankohdat, jotta näkisin onko tulokseni parantuneet. 
 
+### Kokonais arkkitehtuuri
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/activity.png)
