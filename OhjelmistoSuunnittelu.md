@@ -21,5 +21,14 @@ Löytyy wikin juuresta tai:
 
 ### User case & User story
 
+#### User case
+![]()
 
+#### User story
+- Painonnostajana haluan treeniohjelman joka kulkee aina mukanani.
+- Personal trainerina haluan asiakkaitteni ohjelmien pysyvän tallessa.
+- Kuntoilijana tahdon luoda uuden treeniohjelman reissussa ja tallentaa sen, etten hukkaa sitä.
+- Ohjaajana tahdon seurata ohjattavieni treenituloksia.
+- Käyttäjänä haluasin tallentaa paperilliset treeniohjelmani nettiin, jotta voin tarkistaa treeniohjelmani treenin aikana.
+- Käyttäjänä tahtoisin nähdä treenitulosteni ajankohdat, jotta näkisin onko tulokseni parantuneet. 
 
