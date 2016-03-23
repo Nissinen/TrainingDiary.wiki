@@ -11,7 +11,13 @@ Löytyy wikin juuresta tai:
 
 ##Kaaviot
 
-### Prototyyppi
+### Prototyypin mallinnus
+
+#### Login näkymä
+![]()
+
+#### Käyttäjän näkymä
+![]()
 
 ### User case & User story
 
