@@ -5,11 +5,42 @@
 Kuntosaliharjoittelun tyypillinen ongelma on treeniohjelman unohtaminen tai hukkaaminen, sillä ohjelmaa tulisi noudattaa mahdollisimman tarkasti, jotta kehitys olisi maksimaalista. Kuitenkin treeniohjelman unohtaminen johtaa ulkomuistista tekemiseen, jolloin ohjelmaa toteutetaan vain sinnepäin. Lisäksi treenitulosten kirjaaminen harjoittelun jälkeen edistää mm. motivaatiota ja helpottaa harjoittelun seurantaa. Eli erilaisia papereita kertyy helposti hyvinkin paljon. Tähän ratkaisuksi päätimme kehittää TrainingDiaryn, jonne on mahdollista tallentaa treeniohjelmat ja tulokset. Edellämainittuja voidaan tarkastella internetin välityksellä, jolloin kyseistä ongelmaa ei pääse muodostumaan.
 
 ##Projektisuunnitelma
-Sunnittelimme työnjaon jakautuvan seuraavanlaisesti:
+Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö löytyy alempaa aikataulu osiosta):
 
-Yhteistä:
-    -hgj
-        -jhg
+####Yhteistä:
+
+    - Tietokannan rakenteen ja taulujen hahmottelu 6h
+    - Ohjelmiston toiminnan ja rakenteen sopiminen 8h
+    - Käytettävät ympäristöt 2h
+    - Ohjelman kuvaus 1h
+    - Prototyypin piirtäminen 2h
+    - Projektisuunnitelma ja vastuiden jakaminen 2h
+    - Documentaatio 8h
+
+####Olli:
+
+    - Ohjelmistosuunnittelu
+        - Use cases ja user stories 1h
+        - Käsitemallit 1h
+        - Luokkakaavio 1h
+        - Kokonaisarkkitehtuurin kuvaus 1h
+    - Tietokannat
+        - Taulujen linkitykset 2h
+    - PHP
+        - Login / Logout 2h
+        - Ulkoasu 6h
+
+####Mikko:
+
+    - Ohjelmistosuunnittelu
+        - MVC mallin kuvaus 1h
+        - E&R kaavio tietokannasta 1h
+        - Sekvenssikaavio 1h
+    - Tietokannat
+        - Insert lausekkeet 2h
+    - PHP
+        - Käyttäjä oikeuksien ja näkymien tarkistus 8h
+        - Tietokannan kanssa kommunikointi 6h
 
 ##Aikataulu
 Löytyy wikin juuresta tai:
