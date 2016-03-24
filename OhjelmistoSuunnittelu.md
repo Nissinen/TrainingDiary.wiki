@@ -24,8 +24,10 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
         - Käsitemallit 1h
         - Luokkakaavio 1h
         - Kokonaisarkkitehtuurin kuvaus 1h
+
     - Tietokannat
         - Taulujen linkitykset 2h
+
     - PHP
         - Login / Logout 2h
         - Ulkoasu 6h
@@ -36,8 +38,10 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
         - MVC mallin kuvaus 1h
         - E&R kaavio tietokannasta 1h
         - Sekvenssikaavio 1h
+
     - Tietokannat
         - Insert lausekkeet 2h
+
     - PHP
         - Käyttäjä oikeuksien ja näkymien tarkistus 8h
         - Tietokannan kanssa kommunikointi 6h
