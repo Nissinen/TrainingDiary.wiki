@@ -30,11 +30,12 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
         - Taulujen linkitykset 2h
 
     - PHP
+        - Cakephp 3 MVC malliin tutustuminen 8h
         - Login / Logout 2h
         - Tietokantataulujen linkittely 4h
         - Ulkoasu 6h
 
-    - Yhteensä 18h
+    - Yhteensä 26h
 
 ####Mikko:
 
@@ -47,11 +48,12 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
         - Insert lausekkeet 2h
 
     - PHP
+        - Cakephp 3 MVC malliin tutustuminen 8h
         - Käyttäjä oikeuksien ja näkymien tarkistus 8h
         - Tietokannan kanssa kommunikointi 6h
         - Syötetyn salasanan hashaus 2h
 
-    - Yhteensä 21h
+    - Yhteensä 29h
 
 ##Aikataulu
 Löytyy wikin juuresta tai:
