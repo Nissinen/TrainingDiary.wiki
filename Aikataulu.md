@@ -28,6 +28,7 @@
 | 4.3  | 2 | 4h | Tietokannan suunnittelu, frameworkin valitseminen | Tietokannat ja PHP |
 | 4.3  | 2 | 1h | E&R - kaavio tietokannasta | Ohjelmistosuunnittelu |
 | 8.3  | 3 | 2h | Tietokanta taulujen hahmottelu | Tietokannat |
+| 10.3 | 3 | 2h | Dokumentointia | Ohjelmistosuunnittelu |
 | 14.3 | 4 | 1h | Cakephp:n Linux/Windows yhteensopivuus | PHP |
 | 20.3 | 4 | 1h | Autentikointi | PHP |
 | 23.3 | 5 | 3h | Käyttäjien oikeudet | PHP |
