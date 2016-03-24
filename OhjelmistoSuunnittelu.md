@@ -4,6 +4,13 @@
 
 Kuntosaliharjoittelun tyypillinen ongelma on treeniohjelman unohtaminen tai hukkaaminen, sillä ohjelmaa tulisi noudattaa mahdollisimman tarkasti, jotta kehitys olisi maksimaalista. Kuitenkin treeniohjelman unohtaminen johtaa ulkomuistista tekemiseen, jolloin ohjelmaa toteutetaan vain sinnepäin. Lisäksi treenitulosten kirjaaminen harjoittelun jälkeen edistää mm. motivaatiota ja helpottaa harjoittelun seurantaa. Eli erilaisia papereita kertyy helposti hyvinkin paljon. Tähän ratkaisuksi päätimme kehittää TrainingDiaryn, jonne on mahdollista tallentaa treeniohjelmat ja tulokset. Edellämainittuja voidaan tarkastella internetin välityksellä, jolloin kyseistä ongelmaa ei pääse muodostumaan.
 
+##Projektisuunnitelma
+Sunnittelimme työnjaon jakautuvan seuraavanlaisesti:
+
+Yhteistä:
+    -hgj
+        -jhg
+
 ##Aikataulu
 Löytyy wikin juuresta tai:
 
@@ -31,6 +38,15 @@ Löytyy wikin juuresta tai:
 - Ohjaajana tahdon seurata ohjattavieni treenituloksia.
 - Käyttäjänä haluasin tallentaa paperilliset treeniohjelmani nettiin, jotta voin tarkistaa treeniohjelmani treenin aikana.
 - Käyttäjänä tahtoisin nähdä treenitulosteni ajankohdat, jotta näkisin onko tulokseni parantuneet. 
+
+### Käsitemalli
+![]()
+
+### Luokkakaavio
+![]()
+
+### MVC:n toiminta
+![]()
 
 ### Kokonais arkkitehtuuri
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/activity.png)
