@@ -12,10 +12,11 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
     - Tietokannan rakenteen ja taulujen hahmottelu 6h
     - Ohjelmiston toiminnan ja rakenteen suunnittelu 8h
     - Käytettävät ympäristöt 2h
-    - Ohjelman kuvaus 1h
+    - Ohjelman kuvaus 2h
     - Prototyypin hahmottelu 2h
     - Projektisuunnitelma ja vastuiden jakaminen 2h
     - Documentaatio 8h
+    - Yhteensä: 30h
 
 ####Olli:
 
@@ -32,6 +33,8 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
         - Login / Logout 2h
         - Ulkoasu 6h
 
+    - Yhteensä 14h
+
 ####Mikko:
 
     - Ohjelmistosuunnittelu
@@ -45,6 +48,8 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
     - PHP
         - Käyttäjä oikeuksien ja näkymien tarkistus 8h
         - Tietokannan kanssa kommunikointi 6h
+
+    - Yhteensä 19h
 
 ##Aikataulu
 Löytyy wikin juuresta tai:
