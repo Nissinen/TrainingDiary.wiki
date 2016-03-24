@@ -10,7 +10,7 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
 ####Yhteistä:
 
     - Tietokannan rakenteen ja taulujen hahmottelu 6h
-    - Ohjelmiston toiminnan ja rakenteen sopiminen 8h
+    - Ohjelmiston toiminnan ja rakenteen suunnittelu 8h
     - Käytettävät ympäristöt 2h
     - Ohjelman kuvaus 1h
     - Prototyypin piirtäminen 2h
