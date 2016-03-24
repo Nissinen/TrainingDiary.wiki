@@ -16,7 +16,7 @@
 | 18.3 | 4 | 4h | Tietokannan taulujen viimeistely ja linkitysten luominen | Tietokannat |
 | 20.3 | 4 | 3h | Autentikointi | PHP |
 | 24.3 | 5 | 2h | Dokumentaatiota | Ohjelmistosuunnittelu ja PHP |
-| Yht. | - | 20/50 h | - | - |
+| Yht. | - | 29/50 h | - | - |
 
 ### Mikko Pakkanen
 | Pvm | Sprintti | Tunnit | Mitä tehty? | Kurssi |
@@ -31,4 +31,4 @@
 | 14.3 | 4 | 1h | Cakephp:n Linux/Windows yhteensopivuus | PHP |
 | 20.3 | 4 | 1h | Autentikointi | PHP |
 | 23.3 | 5 | 3h | Käyttäjien oikeudet | PHP |
-| Yht. | - | 16/50 h | - | - |
+| Yht. | - | 20/50 h | - | - |
