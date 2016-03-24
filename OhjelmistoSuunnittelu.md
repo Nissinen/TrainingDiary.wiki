@@ -13,7 +13,7 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
     - Ohjelmiston toiminnan ja rakenteen suunnittelu 8h
     - Käytettävät ympäristöt 2h
     - Ohjelman kuvaus 1h
-    - Prototyypin piirtäminen 2h
+    - Prototyypin hahmottelu 2h
     - Projektisuunnitelma ja vastuiden jakaminen 2h
     - Documentaatio 8h
 
