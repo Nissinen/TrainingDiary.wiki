@@ -31,9 +31,10 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
 
     - PHP
         - Login / Logout 2h
+        - Tietokantataulujen linkittely 4h
         - Ulkoasu 6h
 
-    - Yhteensä 14h
+    - Yhteensä 18h
 
 ####Mikko:
 
@@ -48,8 +49,9 @@ Sunnittelimme työnjaon jakautuvan seuraavanlaisesti (toteutunut ajankäyttö l�
     - PHP
         - Käyttäjä oikeuksien ja näkymien tarkistus 8h
         - Tietokannan kanssa kommunikointi 6h
+        - Syötetyn salasanan hashaus 2h
 
-    - Yhteensä 19h
+    - Yhteensä 21h
 
 ##Aikataulu
 Löytyy wikin juuresta tai:
