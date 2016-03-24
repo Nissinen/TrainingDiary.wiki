@@ -88,5 +88,11 @@ Löytyy wikin juuresta tai:
 ### MVC:n toiminta
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/mvctoimintamalli.png)
 
+### Sekvenssikaavio
+![]()
+
+### E&R-kaavio
+![]()
+
 ### Kokonais arkkitehtuuri
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/activity.png)
