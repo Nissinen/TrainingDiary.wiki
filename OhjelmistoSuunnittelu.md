@@ -75,13 +75,13 @@ Löytyy wikin juuresta tai:
 - Käyttäjänä tahtoisin nähdä treenitulosteni ajankohdat, jotta näkisin onko tulokseni parantuneet. 
 
 ### Käsitemalli
-![]()
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/kasitemalli.png)
 
 ### Luokkakaavio
-![]()
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/luokkakaavio.png)
 
 ### MVC:n toiminta
-![]()
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/mvctoimintamalli.png)
 
 ### Kokonais arkkitehtuuri
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/activity.png)
