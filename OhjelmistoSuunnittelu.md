@@ -89,10 +89,10 @@ Löytyy wikin juuresta tai:
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/mvctoimintamalli.png)
 
 ### Sekvenssikaavio
-![]()
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/sekvenssi.png)
 
 ### E&R-kaavio
-![]()
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/Tietokannan-ER-malli.png)
 
 ### Kokonais arkkitehtuuri
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/activity.png)
