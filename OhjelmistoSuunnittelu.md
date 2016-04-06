@@ -98,5 +98,5 @@ Löytyy wikin juuresta tai:
 ### E&R-kaavio
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/Tietokannan-ER-malli.png)
 
-### Kokonais arkkitehtuuri
+### Ohjelman toiminta
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/activity.png)
