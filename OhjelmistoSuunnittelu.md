@@ -73,6 +73,8 @@ Löytyy wikin juuresta tai:
 ### User case & User story
 
 #### User case
+Kyseinen usercase kuvastaa ohjelman kokonaistoimintaa, jossa käyttäjä tulee ensimmäistä kertaa sivustolle ja päättää luoda itselleen tilin ja tutkia mitä sivustolla voi tehdä.
+
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/usercase.png)
 
 #### User story
@@ -90,13 +92,21 @@ Löytyy wikin juuresta tai:
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/luokkakaavio.png)
 
 ### MVC:n toiminta
+Kyseessä on CakePHP 3:n mvc mallin toiminta ja sen toimita järjestys. Tarkoituksena on selventää minkälaisista osista järjestelmä koostuu ja miten ohjelma kommunikoi toisten palasten kanssa.
+
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/mvctoimintamalli.png)
 
 ### Sekvenssikaavio
+Käyttäjä päättää luoda itselleen uuden harjoituksen, mutta haluaa uusia liikkeitä harjoituksiinsa. Joten hän päättää tutkia minkälaisia harjoituksia muilla käyttäjillä on ja hakea niistä motivaatiota uuteen harjoitusohjelmaansa.
+
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/sekvenssi.png)
 
 ### E&R-kaavio
+Tietokannan taulujen tarkka rakenne ja taulujen väliset linkitykset.
+
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/Tietokannan-ER-malli.png)
 
 ### Ohjelman toiminta
+Kaaviossa kuvataan kuinka ohjelman etenee sisäänkirjautumisen jälkeen, kun käyttäjä antaa komentoja ohjelmalle. Käyttäjän oikeuksia tarkkaillaan aina muokkauksia ja selauksia tehdessä aina uloskirjautumiseen asti. Kyseessä siis toimintalogiikka karkealla tasolla.
+
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/activity.png)
