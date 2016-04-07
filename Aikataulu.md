@@ -16,7 +16,9 @@
 | 18.3 | 4 | 4h | Tietokannan taulujen viimeistely ja linkitysten luominen | Tietokannat |
 | 20.3 | 4 | 3h | Autentikointi | PHP |
 | 24.3 | 5 | 2h | Dokumentaatiota | Ohjelmistosuunnittelu ja PHP |
-| Yht. | - | 29/50 h | - | - |
+| 31.3 | 6 | 3h | Näkymien tekoa ja rajauksia | PHP |
+| 7.4  | 7 | 7h | Pieniä korjauksia ja kaavioiden parantelua ja kommentointia | PHP ja Ohjelmistosuunnittelu |
+| Yht. | - | 39/50 h | - | - |
 
 ### Mikko Pakkanen
 | Pvm | Sprintti | Tunnit | Mitä tehty? | Kurssi |
