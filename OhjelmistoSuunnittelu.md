@@ -73,10 +73,18 @@ Yritimme prototyyppejä muodostaessa pitää linjauksen mahdollisimman selkeän�
 
 ### User case & User story
 
-#### User case
-Kyseinen usercase kuvastaa ohjelman kokonaistoimintaa, jossa käyttäjä tulee ensimmäistä kertaa sivustolle ja päättää luoda itselleen tilin ja tutkia mitä sivustolla voi tehdä.
+#### Use caset
+Kyseinen usecase kuvastaa ohjelman kokonaistoimintaa, jossa käyttäjä tulee ensimmäistä kertaa sivustolle ja päättää luoda itselleen tilin ja tutkia mitä sivustolla voi tehdä.
 
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/usercase.png)
+
+Käyttäjä haluaaa selailla muiden treenejä ja muokata niistä itselleen sopivan.
+
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/usecase2.png)
+
+Käyttäjän uuden harjoituksen luominen ja sen tulosten kirjaaminen.
+
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/usecase3.png)
 
 #### User story
 - Painonnostajana haluan treeniohjelman joka kulkee aina mukanani.
@@ -103,6 +111,10 @@ Kyseessä on CakePHP 3:n mvc mallin toiminta ja sen toimita järjestys. Tarkoitu
 Käyttäjä päättää luoda itselleen uuden harjoituksen, mutta haluaa uusia liikkeitä harjoituksiinsa. Joten hän päättää tutkia minkälaisia harjoituksia muilla käyttäjillä on ja hakea niistä motivaatiota uuteen harjoitusohjelmaansa.
 
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/sekvenssi.png)
+
+Uuden harjoituksen luominen alusta loppuun
+
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/sekvenssi2.png)
 
 ### E&R-kaavio
 Tietokannan taulujen tarkka rakenne ja taulujen väliset linkitykset.
