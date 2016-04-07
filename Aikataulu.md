@@ -31,5 +31,6 @@
 | 10.3 | 3 | 2h | Dokumentointia | Ohjelmistosuunnittelu |
 | 14.3 | 4 | 1h | Cakephp:n Linux/Windows yhteensopivuus | PHP |
 | 20.3 | 4 | 1h | Autentikointi | PHP |
-| 23.3 | 5 | 3h | Käyttäjien oikeudet | PHP |
-| Yht. | - | 20/50 h | - | - |
+| 23.3 | 5 | 3h | Näkymien parantelu | PHP |
+| 7.4 | 5 | 5h | Käyttäjäkohtaisten harjoitusten listaaminen | PHP |
+| Yht. | - | 28/50 h | - | - |
