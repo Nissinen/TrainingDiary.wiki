@@ -32,5 +32,6 @@
 | 14.3 | 4 | 1h | Cakephp:n Linux/Windows yhteensopivuus | PHP |
 | 20.3 | 4 | 1h | Autentikointi | PHP |
 | 23.3 | 5 | 3h | Näkymien parantelu | PHP |
-| 7.4 | 5 | 5h | Käyttäjäkohtaisten harjoitusten listaaminen | PHP |
-| Yht. | - | 28/50 h | - | - |
+| 31.3 | 5 | 7h | Käyttäjien oikeuksien rajaaminen | PHP |
+| 7.4 | 5 | 7h | Käyttäjäkohtaisten harjoitusten listaaminen | PHP |
+| Yht. | - | 36/50 h | - | - |
