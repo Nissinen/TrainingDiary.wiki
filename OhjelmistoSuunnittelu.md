@@ -63,6 +63,7 @@ Löytyy wikin juuresta tai:
 ##Kaaviot
 
 ### Prototyypin mallinnus
+Yritimme prototyyppejä muodostaessa pitää linjauksen mahdollisimman selkeänä ja helppokäyttöisenä. Login näkymä ilman mitään ylimääräisiä häiriötekijöitä. Käyttöliittymässä käyttäjän on loogisessa järjestyksessä mahdollista luoda harjoituksia, esim. Luo harjoitus -> Luo liikkeet -> Anna liikkeille liiketiedot. Pyrimme piilottamaan ylimääräiset linkit jotta looginen järjestys pysyisi ja ohjelma olisi helposti käytettävä.
 
 #### Login näkymä
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/login.png)
@@ -89,6 +90,8 @@ Kyseinen usercase kuvastaa ohjelman kokonaistoimintaa, jossa käyttäjä tulee e
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/kasitemalli.png)
 
 ### Luokkakaavio
+Kuvassa on alustava luokka kaavio miten eri palaset kommunikoivat keskenään. Ohjelma kuitenkin rakentuu MVC malliin, jolloin mallista riippuen valmiin tuotoksen luokkakaavio tulee eroamaan alustavasta.
+
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/luokkakaavio.png)
 
 ### MVC:n toiminta
