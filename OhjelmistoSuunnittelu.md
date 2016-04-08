@@ -102,6 +102,10 @@ Kuvassa on alustava luokka kaavio miten eri palaset kommunikoivat keskenään. O
 
 ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/luokkakaavio.png)
 
+Alla olevassa kaaviossa on kuvataan, mistä ylemmässä kaaviossa oleva luokka koostuu. Kaaviossa on kyseessä käyttäjä luokka. Jokainen ylemmän kaavion luokka sisältää samanlaiset komponentit kuin alla olevassa kuvassa on kuvattu, paitsi näkymien määrä saattaa vaihdella.
+
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/luokkakaavio2.png)
+
 ### MVC:n toiminta
 Kyseessä on CakePHP 3:n mvc mallin toiminta ja sen toimita järjestys. Tarkoituksena on selventää minkälaisista osista järjestelmä koostuu ja miten ohjelma kommunikoi toisten palasten kanssa.
 
