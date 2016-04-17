@@ -18,7 +18,10 @@
 | 24.3 | 5 | 2h | Dokumentaatiota | Ohjelmistosuunnittelu ja PHP |
 | 31.3 | 6 | 3h | Näkymien tekoa ja rajauksia | PHP |
 | 7.4  | 7 | 7h | Pieniä korjauksia ja kaavioiden parantelua ja kommentointia | PHP ja Ohjelmistosuunnittelu |
-| Yht. | - | 39/50 h | - | - |
+| 8.4  | 7 | 2h | Kaavioiden kommentointia ja MVC luokkakaavio | Ohjelmistosuunnittelu |
+| 11.4 | 8 | 2h | Tietokantojen harkkatyön lausekkeiden tarkistamista ja niputtaminen | Tietokannat |
+| 17.4 | 8 | 4h | Käyttöliittymän parantelua ja valintojen automatisointia | PHP |
+| Yht. | - | 47/50 h | - | - |
 
 ### Mikko Pakkanen
 | Pvm | Sprintti | Tunnit | Mitä tehty? | Kurssi |
@@ -34,6 +37,8 @@
 | 14.3 | 4 | 1h | Cakephp:n Linux/Windows yhteensopivuus | PHP |
 | 20.3 | 4 | 1h | Autentikointi | PHP |
 | 23.3 | 5 | 3h | Näkymien parantelu | PHP |
-| 31.3 | 5 | 7h | Käyttäjien oikeuksien rajaaminen | PHP |
-| 7.4 | 5 | 7h | Käyttäjäkohtaisten harjoitusten listaaminen | PHP |
-| Yht. | - | 36/50 h | - | - |
+| 31.3 | 6 | 7h | Käyttäjien oikeuksien rajaaminen | PHP |
+| 7.4 | 7 | 7h | Käyttäjäkohtaisten harjoitusten listaaminen | PHP |
+| 11.4 | 8 | 2h | Tietokantojen harkkatyön lausekkeiden tarkistamista ja niputtaminen | Tietokannat |
+| 17.4 | 8 | 4h | Tietokannan kyselyitä ja uppaus herokuun | Tietokannat ja PHP |
+| Yht. | - | 42/50 h | - | - |
