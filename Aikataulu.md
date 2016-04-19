@@ -21,7 +21,8 @@
 | 8.4  | 7 | 2h | Kaavioiden kommentointia ja MVC luokkakaavio | Ohjelmistosuunnittelu |
 | 11.4 | 8 | 2h | Tietokantojen harkkatyön lausekkeiden tarkistamista ja niputtaminen | Tietokannat |
 | 17.4 | 8 | 4h | Käyttöliittymän parantelua ja valintojen automatisointia | PHP |
-| Yht. | - | 47/50 h | - | - |
+| 19.4 | 8 | 1h | Dokumentointia | PHP |
+| Yht. | - | 48/50 h | - | - |
 
 ### Mikko Pakkanen
 | Pvm | Sprintti | Tunnit | Mitä tehty? | Kurssi |
