@@ -22,7 +22,8 @@
 | 11.4 | 8 | 2h | Tietokantojen harkkatyön lausekkeiden tarkistamista ja niputtaminen | Tietokannat |
 | 17.4 | 8 | 4h | Käyttöliittymän parantelua ja valintojen automatisointia | PHP |
 | 19.4 | 8 | 1h | Dokumentointia | PHP |
-| Yht. | - | 48/50 h | - | - |
+| 20.4 | 8 | 3h | Dokumentaatiota ja viimeistelyä | PHP ja Ohjelmointisuunnittelu |
+| Yht. | - | 51/50 h | - | - |
 
 ### Mikko Pakkanen
 | Pvm | Sprintti | Tunnit | Mitä tehty? | Kurssi |
@@ -39,7 +40,8 @@
 | 20.3 | 4 | 1h | Autentikointi | PHP |
 | 23.3 | 5 | 3h | Näkymien parantelu | PHP |
 | 31.3 | 6 | 7h | Käyttäjien oikeuksien rajaaminen | PHP |
-| 7.4 | 7 | 7h | Käyttäjäkohtaisten harjoitusten listaaminen | PHP |
+| 7.4  | 7 | 7h | Käyttäjäkohtaisten harjoitusten listaaminen | PHP |
 | 11.4 | 8 | 2h | Tietokantojen harkkatyön lausekkeiden tarkistamista ja niputtaminen | Tietokannat |
 | 17.4 | 8 | 4h | Tietokannan kyselyitä ja uppaus herokuun | Tietokannat ja PHP |
-| Yht. | - | 42/50 h | - | - |
+| 20.4 | 8 | 4h | Viimeistelyä | PHP |
+| Yht. | - | 46/50 h | - | - |
