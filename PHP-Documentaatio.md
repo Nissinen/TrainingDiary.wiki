@@ -1,6 +1,6 @@
 ### PHP-Documentaatio
 
-#Ohjelman suunnittelu ja kaaviot
+#Ohjelman suunnittelu, tarkoitus ja kaaviot
 Hieman tietoa ohjelman tarkoituksesta, suunnittelusta, käytetystä MVC-mallista, työnjaon jakautumisesta, käyttötarkoituksista ja käytetystä tietokannasta.
 
 [OhjelmistoSuunnittelu](https://github.com/Nissinen/TrainingDiary/wiki/OhjelmistoSuunnittelu)
