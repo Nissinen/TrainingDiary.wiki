@@ -25,16 +25,19 @@ Ratkaisu olisi linkittää liikkeet tietokannassa suoraan käyttäjään. Huomas
 
 #Toteutuneet toiminnot ja kehitysideat
 
-#### Toteutunut ulkoasu
+### Toteutunut ulkoasu
 
-Etusivu
-    ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/frontpage.png)
+####Etusivu
 
-Login
-    ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/loginvalmis.png)
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/frontpage.png)
 
-MyProfile
-    ![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/myprofile.png)
+####Login
+
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/loginvalmis.png)
+
+####MyProfile
+
+![](https://github.com/Nissinen/TrainingDiary/blob/master/kuvat/myprofile.png)
 
 
 ####Toteutuneet toiminnot
